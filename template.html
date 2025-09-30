@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Template Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <!-- Content Header - Top Left (Purple Pill) -->
+      <div class="content-header">
+        <div class="header-info">
+          <p class="header-text">header</p>
+        </div>
+      </div>
+
+      <!-- Navigation Arrows -->
+      <nav class="arrows" aria-label="Slide navigation">
+        <button
+          class="arrow arrow-left"
+          aria-label="Previous"
+          data-state="default"
+        >
+          <span class="arrow-chev"></span>
+        </button>
+        <button
+          class="arrow arrow-right"
+          aria-label="Next"
+          data-state="default"
+        >
+          <span class="arrow-chev"></span>
+        </button>
+      </nav>
+
+      <!-- Content Area - Template Layout -->
+      <section class="content-area">
+        <!-- Two Column Layout -->
+        <div class="content-layout">
+          <!-- Left Column - Content -->
+          <div class="content-column">
+            <h1 class="content-title" id="page-title">Lorem Ipsum</h1>
+            <h2 class="content-subtitle" id="page-subtitle">Lorem Ipsum</h2>
+
+            <div class="content-image">
+              <img
+                id="page-image"
+                src="./assets/logo.png"
+                alt="Content Image"
+              />
+            </div>
+
+            <p class="content-text" id="page-text">Lorem ipsum</p>
+          </div>
+
+          <!-- Right Column - Additional Info -->
+          <div class="info-column">
+            <div class="logo-section">
+              <img src="./assets/logo.png" alt="Logo" class="logo" />
+            </div>
+
+            <div class="info-content">
+              <h2 class="info-title" id="info-title">Lorem Ipsum</h2>
+              <p class="info-text" id="info-text">Lorem Ipsum</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Bottom navigation">
+      <ul class="bottom-nav-list">
+        <li>
+          <a
+            class="nav-btn nav-btn--home is-active is-home"
+            data-variant="home"
+            data-state="active"
+            data-text="Home"
+            href="index.html"
+            >Home</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Unmet Need/MOA"
+            href="template.html"
+            role="button"
+            >Unmet Need/MOA</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--green"
+            data-variant="green"
+            data-state="default"
+            data-text="FRESCO-2"
+            href="template.html"
+            role="button"
+            >FRESCO-2</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Efficacy: OS"
+            href="template.html"
+            role="button"
+            >Efficacy: OS</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Efficacy: PFS"
+            href="template.html"
+            role="button"
+            >Efficacy: PFS</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Safety"
+            href="template.html"
+            role="button"
+            >Safety</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--blue"
+            data-variant="blue"
+            data-state="default"
+            data-text="FRESCO-3"
+            href="template.html"
+            role="button"
+            >FRESCO-3</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Efficacy: OS"
+            href="template.html"
+            role="button"
+            >Efficacy: OS</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Efficacy: PFS"
+            href="template.html"
+            role="button"
+            >Efficacy: PFS</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Safety"
+            href="template.html"
+            role="button"
+            >Safety</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="OOL/ Dosing"
+            href="template.html"
+            role="button"
+            >OOL/ Dosing</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="Assist/ISI"
+            href="template.html"
+            role="button"
+            >Assist/ISI</a
+          >
+        </li>
+        <li>
+          <a
+            class="nav-btn nav-btn--normal"
+            data-variant="normal"
+            data-state="default"
+            data-text="ISI/ References"
+            href="template.html"
+            role="button"
+            >ISI/ References</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <script src="template-script.js"></script>
+  </body>
+</html>
